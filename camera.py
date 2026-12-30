@@ -2,7 +2,7 @@ import os
 import sys
 import time
 
-os.environ["QT_QPA_PLATFORM"] = "xcb"  # stops terminal warning
+os.environ["QT_QPA_PLATFORM"] = "xcb"  # faz o terminal parar de encher o saco. 2026 ninguem usa mais x11. 
 sys.modules["sounddevice"] = None  # type:ignore
 
 import cv2
